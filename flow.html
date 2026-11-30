@@ -1,12 +1,14 @@
 <!DOCTYPE html>
-<html lang="ja" class="scroll-smooth">
+<html lang="ja">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>施工の流れ（7ステップ・事前確認・当日8工程） | 株式会社Aライン</title>
   <meta name="description" content="埼玉を中心にフロアコーティングを施工する株式会社Aラインの「施工の流れ」ページ。お問い合わせから保証書発行までの7ステップ、新築・在宅・集合住宅の事前確認事項、施工当日の8工程をご案内します。" />
   <meta name="keywords" content="フロアコーティング,施工の流れ,事前確認,当日工程,埼玉,株式会社Aライン" />
+  <link rel="canonical" href="https://aline.homes/flow.html" />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://aline.homes/flow.html" />
   <meta property="og:title" content="施工の流れ | 株式会社Aライン" />
   <meta property="og:description" content="お問い合わせから施工・お引渡し・保証書発行までの流れと、施工当日の8工程・事前確認事項をわかりやすくご案内します。" />
   <meta property="og:site_name" content="株式会社Aライン" />
@@ -72,58 +74,8 @@
 </head>
 <body class="antialiased selection:bg-aline-teal selection:text-white">
 
-  <!-- ==================== 1. 共通固定ヘッダー ==================== -->
-  <header class="fixed top-0 left-0 right-0 z-50 glass-header border-b border-slate-200/80 shadow-xs">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2">
-      <!-- 株式会社Aライン ロゴ＆社名 -->
-      <a href="index.html" class="flex items-center gap-2 shrink-0">
-        <span class="js-aline-logo w-9 h-8 sm:w-10 sm:h-9 inline-flex items-center justify-center"></span>
-        <div class="flex items-baseline gap-2">
-          <span class="text-base sm:text-xl font-extrabold tracking-tight text-slate-900">株式会社<span class="font-en">A</span>ライン</span>
-        </div>
-      </a>
-
-      <!-- PC表示ナビゲーション（共通6項目） -->
-      <nav class="hidden md:flex items-center gap-3.5 lg:gap-5 text-xs lg:text-sm font-bold text-slate-700 whitespace-nowrap">
-        <a href="index.html" class="hover:text-aline-teal transition-colors">フロアコーティング</a>
-        <a href="index.html#options" class="hover:text-aline-teal transition-colors">オプション</a>
-        <a href="flow.html" aria-current="page" class="text-aline-teal border-b-2 border-aline-teal pb-0.5 transition-colors">施工の流れ</a>
-        <a href="works.html" class="hover:text-aline-teal transition-colors">施工事例</a>
-        <a href="faq.html" class="hover:text-aline-teal transition-colors">FAQ (質問)</a>
-        <a href="index.html#company" class="hover:text-aline-teal transition-colors">会社概要</a>
-      </nav>
-
-      <!-- PC見積りボタン＆スマホハンバーガーボタン -->
-      <div class="flex items-center gap-2 shrink-0">
-        <a href="tel:08043588815" class="hidden xl:flex items-center gap-1.5 font-en text-lg font-extrabold text-aline-teal hover:text-aline-tealDark">
-          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
-          <span>080-4358-8815</span>
-        </a>
-        <a href="index.html#contact" class="hidden md:inline-flex px-3.5 lg:px-4 py-2.5 rounded-xl bg-aline-teal hover:bg-aline-tealDark text-white text-xs lg:text-sm font-bold shadow-xs transition-all whitespace-nowrap">
-          無料お見積り
-        </a>
-        <!-- スマホ表示ハンバーガーボタン -->
-        <button id="menuBtn" type="button" aria-expanded="false" aria-label="メニューを開く" class="md:hidden p-2.5 rounded-xl text-slate-800 hover:bg-slate-100">
-          <svg id="iconHamburger" class="w-6 h-6 stroke-current" fill="none" stroke-width="2.3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
-          <svg id="iconClose" class="w-6 h-6 stroke-current hidden" fill="none" stroke-width="2.3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
-        </button>
-      </div>
-    </div>
-
-    <!-- スマホドロワーメニュー（共通6項目） -->
-    <div id="mobileMenu" class="md:hidden hidden bg-white border-t border-slate-200 shadow-xl px-4 py-5 space-y-2">
-      <a href="index.html" class="mobile-link flex justify-between items-center px-4 py-3 rounded-xl text-sm font-bold text-slate-800 hover:bg-aline-tealLight hover:text-aline-teal"><span>フロアコーティング</span><span>→</span></a>
-      <a href="index.html#options" class="mobile-link flex justify-between items-center px-4 py-3 rounded-xl text-sm font-bold text-slate-800 hover:bg-aline-tealLight hover:text-aline-teal"><span>オプション</span><span>→</span></a>
-      <a href="flow.html" class="mobile-link flex justify-between items-center px-4 py-3 rounded-xl text-sm font-bold bg-aline-tealLight text-aline-teal"><span>施工の流れ</span><span>→</span></a>
-      <a href="works.html" class="mobile-link flex justify-between items-center px-4 py-3 rounded-xl text-sm font-bold text-slate-800 hover:bg-aline-tealLight hover:text-aline-teal"><span>施工事例</span><span>→</span></a>
-      <a href="faq.html" class="mobile-link flex justify-between items-center px-4 py-3 rounded-xl text-sm font-bold text-slate-800 hover:bg-aline-tealLight hover:text-aline-teal"><span>FAQ (質問)</span><span>→</span></a>
-      <a href="index.html#company" class="mobile-link flex justify-between items-center px-4 py-3 rounded-xl text-sm font-bold text-slate-800 hover:bg-aline-tealLight hover:text-aline-teal"><span>会社概要</span><span>→</span></a>
-      <div class="pt-3 border-t border-slate-100 grid gap-2">
-        <a href="tel:08043588815" class="mobile-link flex items-center justify-center gap-2 py-3 rounded-xl bg-slate-100 text-slate-900 font-en font-extrabold text-sm">080-4358-8815</a>
-        <a href="index.html#contact" class="mobile-link flex items-center justify-center py-3.5 rounded-xl bg-aline-teal text-white font-bold text-sm">無料お見積り・ご相談</a>
-      </div>
-    </div>
-  </header>
+  <!-- ==================== 1. 共通固定ヘッダー（common.js より自動描画） ==================== -->
+  <div id="common-header"></div>
 
   <!-- ==================== 2. ページヘッダー（パンくず＆タイトル＆メイン写真） ==================== -->
   <section class="pt-24 pb-10 sm:pt-28 sm:pb-12 bg-gradient-to-b from-[#F2FAF9] to-white border-b border-slate-200">
@@ -309,8 +261,7 @@
           <a href="index.html#company" class="hover:text-aline-teal transition-colors">会社概要</a>
         </nav>
       </div>
-      <div class="flex flex-col sm:flex-row items-center justify-between gap-2 text-slate-500">
-        <div>〒340-0211 埼玉県久喜市上内1367-33 / TEL: 080-4358-8815</div>
+      <div class="flex flex-col sm:flex-row items-center justify-end gap-2 text-slate-500">
         <div>&copy; A-Line Co., Ltd. All Rights Reserved.</div>
       </div>
     </div>
@@ -320,73 +271,57 @@
     // 1. 株式会社Aライン ロゴSVG描画
     const alineLogoSVG = `<svg viewBox="0 0 120 100" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="株式会社Aライン ロゴ">
       <polygon points="44,4 76,4 38,96 6,96" fill="#00968f"/>
-      <polygon points="44,4 76,4 114,96 82,96" fill="#00968f"/>
-      <polygon points="44,4 76,4 60,42" fill="#075394"/>
-    </svg>`;
-    document.querySelectorAll('.js-aline-logo').forEach(el => { el.innerHTML = alineLogoSVG; });
+  <!-- ==================== 7. 共通フッター（common.js より自動描画） ==================== -->
+  <div id="common-footer"></div>
 
-    // 2. 7つのステップ（STEP 01 〜 STEP 07）オリジナルSVGイラスト＆描画
+  <script src="common.js"></script>
+  <script>
+    // 2. 7つのステップ（STEP 01 〜 STEP 07）元のオリジナルSVGイラスト
     const stepIllustrations = {
-      // STEP 01: お問い合わせ（オペレーター＆電話・LINE・メール相談）
       '01': `<svg viewBox="0 0 240 130" class="w-full h-full max-w-[240px]" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="お問い合わせイラスト">
         <circle cx="120" cy="68" r="46" fill="#E6F5F4"/>
-        <!-- 吹き出し -->
         <rect x="148" y="20" width="54" height="30" rx="10" fill="#FFFFFF" stroke="#00968f" stroke-width="2.2"/>
         <path d="M158 50 L152 59 L167 50 Z" fill="#FFFFFF" stroke="#00968f" stroke-width="2.2" stroke-linejoin="round"/>
         <circle cx="164" cy="35" r="2.5" fill="#00968f"/>
         <circle cx="175" cy="35" r="2.5" fill="#00968f"/>
         <circle cx="186" cy="35" r="2.5" fill="#00968f"/>
-        <!-- オペレーター人物 -->
         <path d="M84 114 C84 92 100 84 120 84 C140 84 156 92 156 114 Z" fill="#00968f"/>
         <path d="M111 84 L120 97 L129 84 Z" fill="#FFFFFF"/>
         <circle cx="120" cy="58" r="19" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.4"/>
-        <!-- ヘッドセット -->
         <path d="M98 58 A22 22 0 0 1 142 58" fill="none" stroke="#075394" stroke-width="3.2" stroke-linecap="round"/>
         <rect x="94" y="52" width="7" height="14" rx="3.5" fill="#075394"/>
         <rect x="139" y="52" width="7" height="14" rx="3.5" fill="#075394"/>
         <path d="M142 66 C142 73 133 74 126 73" fill="none" stroke="#075394" stroke-width="2.4" stroke-linecap="round"/>
         <circle cx="124" cy="73" r="2.5" fill="#075394"/>
-        <!-- 笑顔 -->
         <circle cx="114" cy="56" r="1.8" fill="#1E293B"/>
         <circle cx="126" cy="56" r="1.8" fill="#1E293B"/>
         <path d="M115 63 Q120 67 125 63" fill="none" stroke="#1E293B" stroke-width="2" stroke-linecap="round"/>
-        <!-- スマホアイコン -->
         <rect x="44" y="42" width="26" height="44" rx="5" fill="#FFFFFF" stroke="#075394" stroke-width="2.2"/>
         <line x1="52" y1="79" x2="62" y2="79" stroke="#075394" stroke-width="2" stroke-linecap="round"/>
         <rect x="49" y="50" width="16" height="22" rx="2" fill="#EBF4FA"/>
       </svg>`,
-
-      // STEP 02: お打ち合わせ（対面でのヒアリング・ご提案）
       '02': `<svg viewBox="0 0 240 130" class="w-full h-full max-w-[240px]" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="お打ち合わせイラスト">
         <circle cx="120" cy="68" r="46" fill="#E6F5F4"/>
-        <!-- 吹き出し（中央上部） -->
         <rect x="92" y="16" width="56" height="28" rx="9" fill="#FFFFFF" stroke="#00968f" stroke-width="2.2"/>
         <line x1="103" y1="26" x2="137" y2="26" stroke="#00968f" stroke-width="2.4" stroke-linecap="round"/>
         <line x1="103" y1="34" x2="127" y2="34" stroke="#94A3B8" stroke-width="2.4" stroke-linecap="round"/>
-        <!-- 左の人物（お客様） -->
         <circle cx="76" cy="56" r="13" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.4"/>
         <path d="M54 96 C54 78 64 72 76 72 C88 72 98 78 98 96 Z" fill="#075394"/>
-        <!-- 右の人物（担当者） -->
         <circle cx="164" cy="56" r="13" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.4"/>
         <path d="M142 96 C142 78 152 72 164 72 C176 72 186 78 186 96 Z" fill="#00968f"/>
-        <!-- テーブル＆資料 -->
         <rect x="46" y="94" width="148" height="10" rx="5" fill="#1E293B"/>
         <rect x="103" y="84" width="34" height="10" rx="2" fill="#FFFFFF" stroke="#00968f" stroke-width="2"/>
         <rect x="66" y="104" width="7" height="14" rx="2" fill="#64748B"/>
         <rect x="167" y="104" width="7" height="14" rx="2" fill="#64748B"/>
       </svg>`,
-
-      // STEP 03: お見積り（明瞭な見積書＆電卓）
       '03': `<svg viewBox="0 0 240 130" class="w-full h-full max-w-[240px]" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="お見積りイラスト">
         <circle cx="120" cy="68" r="46" fill="#E6F5F4"/>
-        <!-- 見積書 -->
         <rect x="74" y="20" width="68" height="88" rx="7" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.4"/>
         <rect x="84" y="30" width="48" height="10" rx="3" fill="#00968f"/>
         <line x1="85" y1="52" x2="131" y2="52" stroke="#94A3B8" stroke-width="2.5" stroke-linecap="round"/>
         <line x1="85" y1="63" x2="131" y2="63" stroke="#94A3B8" stroke-width="2.5" stroke-linecap="round"/>
         <line x1="85" y1="74" x2="118" y2="74" stroke="#94A3B8" stroke-width="2.5" stroke-linecap="round"/>
         <line x1="85" y1="88" x2="131" y2="88" stroke="#075394" stroke-width="3.2" stroke-linecap="round"/>
-        <!-- 電卓 -->
         <rect x="132" y="54" width="44" height="58" rx="6" fill="#075394" stroke="#1E293B" stroke-width="2.2"/>
         <rect x="139" y="61" width="30" height="12" rx="2" fill="#E6F5F4"/>
         <circle cx="143" cy="82" r="2.8" fill="#FFFFFF"/>
@@ -398,77 +333,56 @@
         <circle cx="143" cy="102" r="2.8" fill="#FFFFFF"/>
         <rect x="151" y="99" width="17" height="6" rx="2.5" fill="#5EEAD4"/>
       </svg>`,
-
-      // STEP 04: お申込み（スマホ・契約手続き・日程決定カレンダー）
       '04': `<svg viewBox="0 0 240 130" class="w-full h-full max-w-[240px]" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="お申込みイラスト">
         <circle cx="120" cy="68" r="46" fill="#E6F5F4"/>
-        <!-- カレンダー（施工日決定） -->
         <rect x="116" y="28" width="66" height="64" rx="8" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.3"/>
         <path d="M116 36 C116 31.5 119.5 28 124 28 L174 28 C178.5 28 182 31.5 182 36 L182 46 L116 46 Z" fill="#00968f"/>
         <line x1="133" y1="22" x2="133" y2="33" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/>
         <line x1="165" y1="22" x2="165" y2="33" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/>
-        <!-- カレンダー日付＆チェック -->
         <rect x="126" y="55" width="10" height="8" rx="2" fill="#E2E8F0"/>
         <rect x="144" y="55" width="10" height="8" rx="2" fill="#E2E8F0"/>
         <rect x="162" y="55" width="10" height="8" rx="2" fill="#E2E8F0"/>
         <rect x="126" y="71" width="10" height="8" rx="2" fill="#E2E8F0"/>
         <circle cx="149" cy="75" r="8" fill="#075394"/>
         <path d="M145.5 75 L148 77.5 L153 72.5" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        <!-- スマホ -->
         <rect x="64" y="34" width="44" height="76" rx="8" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.4"/>
         <rect x="70" y="44" width="32" height="52" rx="3" fill="#EBF4FA"/>
         <circle cx="86" cy="103" r="2.5" fill="#94A3B8"/>
         <path d="M78 70 L84 76 L95 64" fill="none" stroke="#00968f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>`,
-
-      // STEP 05: 施工（フロアコーティング塗布＆輝くフローリング）
       '05': `<svg viewBox="0 0 240 130" class="w-full h-full max-w-[240px]" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="施工イラスト">
         <circle cx="120" cy="68" r="46" fill="#E6F5F4"/>
-        <!-- フローリング床 -->
         <polygon points="38,112 72,88 202,88 182,112" fill="#D1EFEA" stroke="#00968f" stroke-width="2"/>
         <line x1="60" y1="100" x2="192" y2="100" stroke="#00968f" stroke-width="1.2" opacity="0.5"/>
-        <!-- 施工スタッフ（モップ／コーター作業） -->
         <circle cx="136" cy="34" r="11" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.4"/>
         <path d="M124 48 L148 48 L153 78 L120 78 Z" fill="#00968f" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
-        <!-- 脚 -->
         <line x1="128" y1="78" x2="122" y2="100" stroke="#075394" stroke-width="5.5" stroke-linecap="round"/>
         <line x1="145" y1="78" x2="152" y2="100" stroke="#075394" stroke-width="5.5" stroke-linecap="round"/>
-        <!-- 腕とコーターの柄 -->
         <line x1="125" y1="56" x2="106" y2="66" stroke="#1E293B" stroke-width="3.2" stroke-linecap="round"/>
         <line x1="112" y1="56" x2="86" y2="101" stroke="#1E293B" stroke-width="3" stroke-linecap="round"/>
         <rect x="70" y="98" width="32" height="7" rx="3" fill="#075394"/>
-        <!-- キラキラ（ツヤ表現） -->
         <path d="M62 66 L65 73 L72 76 L65 79 L62 86 L59 79 L52 76 L59 73 Z" fill="#00968f"/>
         <path d="M178 60 L180 65 L185 67 L180 69 L178 74 L176 69 L171 67 L176 65 Z" fill="#075394"/>
       </svg>`,
-
-      // STEP 06: お引渡し（仕上がり確認＆鍵のお渡し）
       '06': `<svg viewBox="0 0 240 130" class="w-full h-full max-w-[240px]" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="お引渡しイラスト">
         <circle cx="120" cy="68" r="46" fill="#E6F5F4"/>
-        <!-- 家のシルエット -->
         <path d="M84 62 L120 34 L156 62 L156 106 L84 106 Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.4" stroke-linejoin="round"/>
         <path d="M76 64 L120 28 L164 64" fill="none" stroke="#00968f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-        <!-- 鍵のアイコン（中央） -->
         <circle cx="110" cy="76" r="10" fill="#EBF4FA" stroke="#075394" stroke-width="3"/>
         <line x1="120" y1="76" x2="142" y2="76" stroke="#075394" stroke-width="3" stroke-linecap="round"/>
         <line x1="133" y1="76" x2="133" y2="83" stroke="#075394" stroke-width="3" stroke-linecap="round"/>
         <line x1="140" y1="76" x2="140" y2="82" stroke="#075394" stroke-width="3" stroke-linecap="round"/>
-        <!-- キラキラ -->
         <path d="M174 36 L176.5 42 L182.5 44.5 L176.5 47 L174 53 L171.5 47 L165.5 44.5 L171.5 42 Z" fill="#00968f"/>
         <path d="M64 46 L66 50.5 L70.5 52.5 L66 54.5 L64 59 L62 54.5 L57.5 52.5 L62 50.5 Z" fill="#075394"/>
       </svg>`,
-
-      // STEP 07: 保証書の発行（長期保証書＆安心の盾マーク）
       '07': `<svg viewBox="0 0 240 130" class="w-full h-full max-w-[240px]" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="保証書の発行イラスト">
         <circle cx="120" cy="68" r="46" fill="#E6F5F4"/>
-        <!-- 保証書（横型賞状・証明書スタイル） -->
         <rect x="52" y="26" width="122" height="80" rx="8" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.4"/>
         <rect x="60" y="34" width="106" height="64" rx="4" fill="none" stroke="#00968f" stroke-width="1.6" stroke-dasharray="4 3"/>
         <rect x="74" y="44" width="54" height="9" rx="3" fill="#00968f"/>
         <line x1="74" y1="63" x2="132" y2="63" stroke="#94A3B8" stroke-width="2.5" stroke-linecap="round"/>
         <line x1="74" y1="73" x2="122" y2="73" stroke="#94A3B8" stroke-width="2.5" stroke-linecap="round"/>
         <line x1="74" y1="83" x2="112" y2="83" stroke="#94A3B8" stroke-width="2.5" stroke-linecap="round"/>
-        <!-- 認定リボン＆盾バッジ -->
         <path d="M164 46 L186 54 L186 72 C186 84 176 93 164 98 C152 93 142 84 142 72 L142 54 Z" fill="#075394" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round"/>
         <path d="M155 71 L162 78 L175 64" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>`
@@ -495,92 +409,76 @@
       </div>
     </div>`).join('');
 
-    // 3. 施工の流れ（当日の8工程）シンプルな線画ワンポイントイラスト＆描画
+    // 3. 施工の流れ（当日の8工程）グリーン線画タッチ
     const workStepIcons = {
-      // 1. お立合い（お客様とスタッフでの対面確認）
-      '1': `<svg viewBox="0 0 120 80" class="w-28 h-20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <circle cx="38" cy="24" r="9" stroke="#1E293B" stroke-width="2.2"/>
-        <path d="M22 58 C22 44 29 38 38 38 C47 38 54 44 54 58" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
-        <circle cx="82" cy="24" r="9" stroke="#00968f" stroke-width="2.2"/>
-        <path d="M66 58 C66 44 73 38 82 38 C91 38 98 44 98 58" stroke="#00968f" stroke-width="2.2" stroke-linecap="round"/>
-        <rect x="49" y="14" width="22" height="15" rx="4" stroke="#00968f" stroke-width="2"/>
-        <path d="M55 21.5 L58.5 25 L65 18.5" stroke="#00968f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        <line x1="16" y1="64" x2="104" y2="64" stroke="#CBD5E1" stroke-width="2" stroke-linecap="round"/>
+      '1': `<svg viewBox="0 0 140 100" class="w-32 h-24" fill="none" stroke="#00968f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="お立合い線画">
+        <circle cx="42" cy="34" r="10"/>
+        <path d="M24 72 C24 58 32 52 42 52 C52 52 60 58 60 72"/>
+        <circle cx="98" cy="34" r="10"/>
+        <path d="M80 72 C80 58 88 52 98 52 C108 52 116 58 116 72"/>
+        <rect x="57" y="18" width="26" height="18" rx="5" fill="#FFFFFF"/>
+        <path d="M64 27 L68 31 L76 23"/>
+        <line x1="20" y1="80" x2="120" y2="80"/>
       </svg>`,
-
-      // 2. 清掃（ワイパーとピカピカの床）
-      '2': `<svg viewBox="0 0 120 80" class="w-28 h-20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <line x1="76" y1="12" x2="54" y2="54" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
-        <rect x="34" y="54" width="40" height="9" rx="3" stroke="#00968f" stroke-width="2.2"/>
-        <line x1="20" y1="67" x2="100" y2="67" stroke="#CBD5E1" stroke-width="2" stroke-linecap="round"/>
-        <path d="M30 22 L32 27 L37 29 L32 31 L30 36 L28 31 L23 29 L28 27 Z" stroke="#00968f" stroke-width="1.8" stroke-linejoin="round"/>
-        <path d="M88 34 L89.5 38 L93.5 39.5 L89.5 41 L88 45 L86.5 41 L82.5 39.5 L86.5 38 Z" stroke="#1E293B" stroke-width="1.6" stroke-linejoin="round"/>
+      '2': `<svg viewBox="0 0 140 100" class="w-32 h-24" fill="none" stroke="#00968f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="清掃線画">
+        <line x1="90" y1="16" x2="64" y2="62"/>
+        <rect x="42" y="62" width="44" height="11" rx="3.5" fill="#FFFFFF"/>
+        <line x1="22" y1="80" x2="118" y2="80"/>
+        <path d="M36 28 L38.5 34 L44.5 36.5 L38.5 39 L36 45 L33.5 39 L27.5 36.5 L33.5 34 Z"/>
+        <path d="M104 42 L106 46.5 L110.5 48.5 L106 50.5 L104 55 L102 50.5 L97.5 48.5 L102 46.5 Z"/>
       </svg>`,
-
-      // 3. 養生（マスキングテープのロールと保護ライン）
-      '3': `<svg viewBox="0 0 120 80" class="w-28 h-20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <circle cx="44" cy="40" r="18" stroke="#1E293B" stroke-width="2.2"/>
-        <circle cx="44" cy="40" r="7" stroke="#00968f" stroke-width="2.2"/>
-        <path d="M44 58 L94 58 L94 48 L60 48" stroke="#00968f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-        <line x1="68" y1="53" x2="86" y2="53" stroke="#00968f" stroke-width="1.8" stroke-dasharray="3 3" stroke-linecap="round"/>
-        <line x1="18" y1="66" x2="102" y2="66" stroke="#CBD5E1" stroke-width="2" stroke-linecap="round"/>
+      '3': `<svg viewBox="0 0 140 100" class="w-32 h-24" fill="none" stroke="#00968f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="養生線画">
+        <circle cx="50" cy="48" r="21"/>
+        <circle cx="50" cy="48" r="8"/>
+        <path d="M50 69 H110 V57 H69"/>
+        <line x1="78" y1="63" x2="100" y2="63" stroke-dasharray="3 3"/>
+        <line x1="22" y1="79" x2="118" y2="79"/>
       </svg>`,
-
-      // 4. 簡易補修（リペアペンで床のキズを補修）
-      '4': `<svg viewBox="0 0 120 80" class="w-28 h-20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <path d="M74 16 L84 26 L52 58 L40 60 L42 48 Z" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round"/>
-        <line x1="66" y1="24" x2="76" y2="34" stroke="#00968f" stroke-width="2.2"/>
-        <path d="M24 62 Q32 58 40 60" stroke="#00968f" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3"/>
-        <path d="M88 42 L90 46 L94 48 L90 50 L88 54 L86 50 L82 48 L86 46 Z" stroke="#00968f" stroke-width="1.8" stroke-linejoin="round"/>
-        <line x1="18" y1="67" x2="102" y2="67" stroke="#CBD5E1" stroke-width="2" stroke-linecap="round"/>
+      '4': `<svg viewBox="0 0 140 100" class="w-32 h-24" fill="none" stroke="#00968f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="簡易補修線画">
+        <path d="M86 18 L98 30 L60 68 L45 71 L48 56 Z"/>
+        <line x1="76" y1="28" x2="88" y2="40"/>
+        <path d="M26 73 Q36 68 45 71" stroke-dasharray="3 3"/>
+        <path d="M102 48 L104 52.5 L108.5 54.5 L104 56.5 L102 61 L100 56.5 L95.5 54.5 L100 52.5 Z"/>
+        <line x1="22" y1="80" x2="118" y2="80"/>
       </svg>`,
-
-      // 5. 施工（平らなフローリングワイパーでのコーティング塗布とツヤ）
-      '5': `<svg viewBox="0 0 120 80" class="w-28 h-20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <!-- 柄（ポール） -->
-        <line x1="80" y1="12" x2="62" y2="49" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round"/>
-        <!-- ジョイント部 -->
-        <rect x="57" y="45" width="10" height="6" rx="2" stroke="#1E293B" stroke-width="2" fill="#FFFFFF"/>
-        <!-- 平らなフローリングワイパーヘッド（上面プレート） -->
-        <path d="M36 51 L78 45 L92 54 L50 60 Z" stroke="#1E293B" stroke-width="2.2" stroke-linejoin="round" fill="#FFFFFF"/>
-        <!-- 下部の平らな塗布パッド（モップシート） -->
-        <path d="M36 51 L36 55 L50 64 L92 58 L92 54" stroke="#00968f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-        <!-- 塗り広げたツヤの表現＆キラキラ -->
-        <line x1="20" y1="66" x2="102" y2="66" stroke="#CBD5E1" stroke-width="2" stroke-linecap="round"/>
-        <path d="M22 57 L32 55 M26 62 L38 60" stroke="#00968f" stroke-width="1.8" stroke-linecap="round"/>
-        <path d="M34 24 L36 29 L41 31 L36 33 L34 38 L32 33 L27 31 L32 29 Z" stroke="#00968f" stroke-width="1.8" stroke-linejoin="round"/>
-        <path d="M94 26 L95.5 29.5 L99 31 L95.5 32.5 L94 36 L92.5 32.5 L89 31 L92.5 29.5 Z" stroke="#00968f" stroke-width="1.6" stroke-linejoin="round"/>
+      '5': `<svg viewBox="0 0 140 100" class="w-32 h-24" fill="none" stroke="#00968f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="施工線画">
+        <!-- 床の基準線 -->
+        <line x1="20" y1="84" x2="120" y2="84"/>
+        <!-- 手前にある横長モップヘッド（シート部分） -->
+        <polygon points="34,63 94,55 106,66 46,74" fill="#FFFFFF"/>
+        <polyline points="34,63 34,68 46,79 106,71 106,66"/>
+        <!-- ヘッドのちょうど中央にあるジョイント（差し込み接合部） -->
+        <rect x="65" y="57" width="10" height="8" rx="2" fill="#FFFFFF"/>
+        <!-- 中央ジョイントから斜め右上へまっすぐ伸びる柄（棒） -->
+        <line x1="70" y1="57" x2="88" y2="14" stroke-width="3"/>
+        <!-- ツヤ・輝きの表現 -->
+        <path d="M36 28 L38.5 34 L44.5 36.5 L38.5 39 L36 45 L33.5 39 L27.5 36.5 L33.5 34 Z"/>
+        <path d="M106 38 L108 42.5 L112.5 44.5 L108 46.5 L106 51 L104 46.5 L99.5 44.5 L104 42.5 Z"/>
       </svg>`,
-
-      // 6. オプション施工（水まわり・クロス等のプラスケア）
-      '6': `<svg viewBox="0 0 120 80" class="w-28 h-20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <path d="M48 16 C48 16 32 36 32 47 A16 16 0 0 0 64 47 C64 36 48 16 48 16 Z" stroke="#00968f" stroke-width="2.2" stroke-linejoin="round"/>
-        <path d="M42 48 A7 7 0 0 0 49 55" stroke="#00968f" stroke-width="2" stroke-linecap="round"/>
-        <circle cx="80" cy="46" r="14" stroke="#1E293B" stroke-width="2.2"/>
-        <line x1="80" y1="39" x2="80" y2="53" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
-        <line x1="73" y1="46" x2="87" y2="46" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+      '6': `<svg viewBox="0 0 140 100" class="w-32 h-24" fill="none" stroke="#00968f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="オプション施工線画">
+        <path d="M54 20 C54 20 35 43 35 56 A19 19 0 0 0 73 56 C73 43 54 20 54 20 Z"/>
+        <path d="M47 58 A8 8 0 0 0 55 66"/>
+        <circle cx="92" cy="56" r="16" fill="#FFFFFF"/>
+        <line x1="92" y1="48" x2="92" y2="64"/>
+        <line x1="84" y1="56" x2="100" y2="56"/>
       </svg>`,
-
-      // 7. 確認／仕上げ（チェックリストと仕上がり点検）
-      '7': `<svg viewBox="0 0 120 80" class="w-28 h-20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <rect x="34" y="14" width="44" height="54" rx="5" stroke="#1E293B" stroke-width="2.2"/>
-        <path d="M46 14 L46 10 L66 10 L66 14" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M43 31 L46.5 34.5 L53 28" stroke="#00968f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-        <line x1="58" y1="31" x2="69" y2="31" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round"/>
-        <path d="M43 45 L46.5 48.5 L53 42" stroke="#00968f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-        <line x1="58" y1="45" x2="69" y2="45" stroke="#94A3B8" stroke-width="2.2" stroke-linecap="round"/>
-        <circle cx="82" cy="52" r="9" fill="#FFFFFF" stroke="#00968f" stroke-width="2.2"/>
-        <line x1="88.5" y1="58.5" x2="95" y2="65" stroke="#00968f" stroke-width="2.4" stroke-linecap="round"/>
+      '7': `<svg viewBox="0 0 140 100" class="w-32 h-24" fill="none" stroke="#00968f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="確認・仕上げ線画">
+        <rect x="38" y="18" width="52" height="64" rx="6"/>
+        <path d="M52 18 V13 H76 V18"/>
+        <path d="M49 38 L53 42 L61 34"/>
+        <line x1="67" y1="38" x2="80" y2="38"/>
+        <path d="M49 54 L53 58 L61 50"/>
+        <line x1="67" y1="54" x2="80" y2="54"/>
+        <circle cx="94" cy="64" r="11" fill="#FFFFFF"/>
+        <line x1="102" y1="72" x2="110" y2="80"/>
       </svg>`,
-
-      // 8. お引渡し（住まいと鍵のお渡し）
-      '8': `<svg viewBox="0 0 120 80" class="w-28 h-20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <path d="M24 38 L60 14 L96 38" stroke="#00968f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M34 34 L34 64 L86 64 L86 34" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="51" cy="48" r="7" stroke="#00968f" stroke-width="2.2"/>
-        <line x1="58" y1="48" x2="75" y2="48" stroke="#00968f" stroke-width="2.2" stroke-linecap="round"/>
-        <line x1="68" y1="48" x2="68" y2="54" stroke="#00968f" stroke-width="2.2" stroke-linecap="round"/>
-        <line x1="73" y1="48" x2="73" y2="53" stroke="#00968f" stroke-width="2.2" stroke-linecap="round"/>
+      '8': `<svg viewBox="0 0 140 100" class="w-32 h-24" fill="none" stroke="#00968f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="お引渡し線画">
+        <path d="M30 46 L70 18 L110 46"/>
+        <path d="M40 40 V82 H100 V40"/>
+        <circle cx="61" cy="58" r="8"/>
+        <line x1="69" y1="58" x2="87" y2="58"/>
+        <line x1="79" y1="58" x2="79" y2="65"/>
+        <line x1="85" y1="58" x2="85" y2="64"/>
       </svg>`
     };
 
@@ -605,21 +503,6 @@
       </div>
       <p class="text-[13.5px] text-slate-600 leading-relaxed">${w.desc}</p>
     </div>`).join('');
-
-    // 4. スマホハンバーガーメニュー開閉処理
-    const menuBtn = document.getElementById('menuBtn');
-    const mobileMenu = document.getElementById('mobileMenu');
-    const iconHam = document.getElementById('iconHamburger');
-    const iconClose = document.getElementById('iconClose');
-
-    function toggleMenu(open) {
-      mobileMenu.classList.toggle('hidden', !open);
-      iconHam.classList.toggle('hidden', open);
-      iconClose.classList.toggle('hidden', !open);
-      menuBtn.setAttribute('aria-expanded', String(open));
-    }
-    menuBtn.addEventListener('click', () => toggleMenu(mobileMenu.classList.contains('hidden')));
-    document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => toggleMenu(false)));
   </script>
 </body>
 </html>

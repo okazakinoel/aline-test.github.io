@@ -1,12 +1,14 @@
 <!DOCTYPE html>
-<html lang="ja" class="scroll-smooth">
+<html lang="ja">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>よくある質問・FAQ（埼玉のフロアコーティング） | 株式会社Aライン</title>
   <meta name="description" content="埼玉を中心にフロアコーティングを施工する株式会社Aラインのよくある質問（FAQ）ページ。対応エリア、Aラインコート（マットガラス・ツヤUV）と愛ペットコートの違い、施工日数や立ち会い、在宅施工、保証内容まで詳しくお答えします。" />
   <meta name="keywords" content="フロアコーティング,よくある質問,FAQ,埼玉,久喜,ペット,保証,在宅施工,株式会社Aライン" />
+  <link rel="canonical" href="https://aline.homes/faq.html" />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://aline.homes/faq.html" />
   <meta property="og:title" content="FAQ (質問) | 株式会社Aライン" />
   <meta property="og:description" content="フロアコーティングの選び方、埼玉県の対応エリア、ペットへの安全性、施工当日の流れ、保証内容などよくあるご質問をまとめました。" />
   <meta property="og:site_name" content="株式会社Aライン" />
@@ -99,58 +101,8 @@
 </head>
 <body class="antialiased selection:bg-aline-teal selection:text-white">
 
-  <!-- ==================== 1. 共通固定ヘッダー ==================== -->
-  <header class="fixed top-0 left-0 right-0 z-50 glass-header border-b border-slate-200/80 shadow-xs">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2">
-      <!-- 株式会社Aライン ロゴ＆社名 -->
-      <a href="index.html" class="flex items-center gap-2 shrink-0">
-        <span class="js-aline-logo w-9 h-8 sm:w-10 sm:h-9 inline-flex items-center justify-center"></span>
-        <div class="flex items-baseline gap-2">
-          <span class="text-base sm:text-xl font-extrabold tracking-tight text-slate-900">株式会社<span class="font-en">A</span>ライン</span>
-        </div>
-      </a>
-
-      <!-- PC表示ナビゲーション（共通6項目） -->
-      <nav class="hidden md:flex items-center gap-3.5 lg:gap-5 text-xs lg:text-sm font-bold text-slate-700 whitespace-nowrap">
-        <a href="index.html" class="hover:text-aline-teal transition-colors">フロアコーティング</a>
-        <a href="index.html#options" class="hover:text-aline-teal transition-colors">オプション</a>
-        <a href="flow.html" class="hover:text-aline-teal transition-colors">施工の流れ</a>
-        <a href="works.html" class="hover:text-aline-teal transition-colors">施工事例</a>
-        <a href="faq.html" aria-current="page" class="text-aline-teal border-b-2 border-aline-teal pb-0.5 transition-colors">FAQ (質問)</a>
-        <a href="index.html#company" class="hover:text-aline-teal transition-colors">会社概要</a>
-      </nav>
-
-      <!-- PC見積りボタン＆スマホハンバーガーボタン -->
-      <div class="flex items-center gap-2 shrink-0">
-        <a href="tel:08043588815" class="hidden xl:flex items-center gap-1.5 font-en text-lg font-extrabold text-aline-teal hover:text-aline-tealDark">
-          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 5a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.58a1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
-          <span>080-4358-8815</span>
-        </a>
-        <a href="index.html#contact" class="hidden md:inline-flex px-3.5 lg:px-4 py-2.5 rounded-xl bg-aline-teal hover:bg-aline-tealDark text-white text-xs lg:text-sm font-bold shadow-xs transition-all whitespace-nowrap">
-          無料お見積り
-        </a>
-        <!-- スマホ表示ハンバーガーボタン -->
-        <button id="menuBtn" type="button" aria-expanded="false" aria-label="メニューを開く" class="md:hidden p-2.5 rounded-xl text-slate-800 hover:bg-slate-100">
-          <svg id="iconHamburger" class="w-6 h-6 stroke-current" fill="none" stroke-width="2.3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
-          <svg id="iconClose" class="w-6 h-6 stroke-current hidden" fill="none" stroke-width="2.3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
-        </button>
-      </div>
-    </div>
-
-    <!-- スマホドロワーメニュー（共通6項目） -->
-    <div id="mobileMenu" class="md:hidden hidden bg-white border-t border-slate-200 shadow-xl px-4 py-5 space-y-2">
-      <a href="index.html" class="mobile-link flex justify-between items-center px-4 py-3 rounded-xl text-sm font-bold text-slate-800 hover:bg-aline-tealLight hover:text-aline-teal"><span>フロアコーティング</span><span>→</span></a>
-      <a href="index.html#options" class="mobile-link flex justify-between items-center px-4 py-3 rounded-xl text-sm font-bold text-slate-800 hover:bg-aline-tealLight hover:text-aline-teal"><span>オプション</span><span>→</span></a>
-      <a href="flow.html" class="mobile-link flex justify-between items-center px-4 py-3 rounded-xl text-sm font-bold text-slate-800 hover:bg-aline-tealLight hover:text-aline-teal"><span>施工の流れ</span><span>→</span></a>
-      <a href="works.html" class="mobile-link flex justify-between items-center px-4 py-3 rounded-xl text-sm font-bold text-slate-800 hover:bg-aline-tealLight hover:text-aline-teal"><span>施工事例</span><span>→</span></a>
-      <a href="faq.html" class="mobile-link flex justify-between items-center px-4 py-3 rounded-xl text-sm font-bold bg-aline-tealLight text-aline-teal"><span>FAQ (質問)</span><span>→</span></a>
-      <a href="index.html#company" class="mobile-link flex justify-between items-center px-4 py-3 rounded-xl text-sm font-bold text-slate-800 hover:bg-aline-tealLight hover:text-aline-teal"><span>会社概要</span><span>→</span></a>
-      <div class="pt-3 border-t border-slate-100 grid gap-2">
-        <a href="tel:08043588815" class="mobile-link flex items-center justify-center gap-2 py-3 rounded-xl bg-slate-100 text-slate-900 font-en font-extrabold text-sm">080-4358-8815</a>
-        <a href="index.html#contact" class="mobile-link flex items-center justify-center py-3.5 rounded-xl bg-aline-teal text-white font-bold text-sm">無料お見積り・ご相談</a>
-      </div>
-    </div>
-  </header>
+  <!-- ==================== 1. 共通固定ヘッダー（common.js より自動描画） ==================== -->
+  <div id="common-header"></div>
 
   <!-- ==================== 2. ページヘッダー（パンくず＆タイトル＆アイキャッチ） ==================== -->
   <section class="pt-24 pb-10 sm:pt-28 sm:pb-12 bg-gradient-to-b from-[#F2FAF9] to-white border-b border-slate-200">
@@ -296,7 +248,7 @@
         </nav>
       </div>
       <div class="flex flex-col sm:flex-row items-center justify-between gap-2 text-slate-500">
-        <div>〒340-0211 埼玉県久喜市上内1367-33 / TEL: 080-4358-8815</div>
+      <div class="flex flex-col sm:flex-row items-center justify-end gap-2 text-slate-500">
         <div>&copy; A-Line Co., Ltd. All Rights Reserved.</div>
       </div>
     </div>
@@ -306,11 +258,11 @@
     // 1. 株式会社Aライン ロゴSVG描画
     const alineLogoSVG = `<svg viewBox="0 0 120 100" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="株式会社Aライン ロゴ">
       <polygon points="44,4 76,4 38,96 6,96" fill="#00968f"/>
-      <polygon points="44,4 76,4 114,96 82,96" fill="#00968f"/>
-      <polygon points="44,4 76,4 60,42" fill="#075394"/>
-    </svg>`;
-    document.querySelectorAll('.js-aline-logo').forEach(el => { el.innerHTML = alineLogoSVG; });
+  <!-- ==================== 5. 共通フッター（common.js より自動描画） ==================== -->
+  <div id="common-footer"></div>
 
+  <script src="common.js"></script>
+  <script>
     // 2. FAQデータ＆アコーディオン描画関数
     function renderFaqList(containerId, items, badgeColor) {
       const container = document.getElementById(containerId);
@@ -394,21 +346,6 @@
         a: '<p>はい、お見積り・ご相談・訪問お見積り（現地調査）は<strong>無料</strong>です。また、水まわりコーティング・防カビコーティング・クロスコーティング・玄関石材コーティング・エコカラット・窓ガラスフィルム・アクセントクロスなどのオプション施工もフロアコーティングと同日施工が可能です。</p>'
       }
     ], 'bg-slate-800');
-
-    // 3. スマホハンバーガーメニュー開閉処理
-    const menuBtn = document.getElementById('menuBtn');
-    const mobileMenu = document.getElementById('mobileMenu');
-    const iconHam = document.getElementById('iconHamburger');
-    const iconClose = document.getElementById('iconClose');
-
-    function toggleMenu(open) {
-      mobileMenu.classList.toggle('hidden', !open);
-      iconHam.classList.toggle('hidden', open);
-      iconClose.classList.toggle('hidden', !open);
-      menuBtn.setAttribute('aria-expanded', String(open));
-    }
-    menuBtn.addEventListener('click', () => toggleMenu(mobileMenu.classList.contains('hidden')));
-    document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => toggleMenu(false)));
   </script>
 </body>
 </html>
