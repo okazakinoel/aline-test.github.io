@@ -1,6 +1,6 @@
 /**
  * 株式会社Aライン 共通ヘッダー・フッター・ナビゲーション部品
- * 1か所修正するだけで全ページ（index.html / flow.html / works.html / faq.html / interview.html）に反映されます。
+ * 1か所修正するだけで全ページ（index.html / flow.html / works.html / faq.html / interview.html / privacy.html）に反映されます。
  */
 (function () {
   // 1. 株式会社Aライン 公式ロゴSVG
@@ -19,6 +19,7 @@
   const isWorks = page === 'works';
   const isFaq = page === 'faq';
   const isInterview = page === 'interview' || page === 'interview_2';
+  const isPrivacy = page === 'privacy';
 
   // PCナビのアクティブ状態クラス生成
   function navClass(active) {
@@ -115,7 +116,7 @@
     </div>
   </header>`;
 
-  // 4. 共通フッターHTML
+  // 4. 共通フッターHTML（フッターにのみ「個人情報保護」を表示・他より少し控えめなトーンに調整）
   const footerHTML = `
   <footer class="bg-slate-900 text-slate-400 py-10 text-xs">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
@@ -133,6 +134,7 @@
           <a href="faq.html" class="${isFaq ? 'text-white ' : ''}hover:text-aline-teal transition-colors">FAQ (質問)</a>
           <a href="${companyHref}" class="hover:text-aline-teal transition-colors">会社概要</a>
           <a href="interview.html" class="${isInterview ? 'text-white ' : ''}hover:text-aline-teal transition-colors">代表者取材</a>
+          <a href="privacy.html" ${isPrivacy ? 'aria-current="page"' : ''} class="${isPrivacy ? 'text-slate-200 ' : 'text-slate-400 '}font-medium hover:text-aline-teal transition-colors">個人情報保護</a>
         </nav>
       </div>
       <div class="flex flex-col sm:flex-row items-center justify-end gap-2 text-slate-500">
