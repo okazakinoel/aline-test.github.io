@@ -160,25 +160,25 @@
         <span class="text-aline-teal">久喜白岡JCT拠点</span>で県内全域へ駆けつけます
       </h1>
 
-      <!-- リード文 -->
-      <p class="text-[15px] sm:text-base text-slate-600 leading-relaxed mt-4">
-        <strong>株式会社Aライン</strong>は、埼玉県久喜市を拠点に、埼玉県全域をはじめ東京・神奈川・千葉・北関東エリアで住宅のフロアコーティングを手がけています。
-        高速道路の要衝である<strong>久喜白岡ジャンクション</strong>に隣接する立地を活かしたフットワークと、業界歴16年の経験から確立した独自の施工基準で、新築戸建て・マンションから在宅のお住まいまで一貫した高品質施工をお届けします。
-      </p>
+      <!-- タイトル下メイン画像（久喜白岡JCT分岐案内標識） -->
+      <div class="mt-6 rounded-3xl overflow-hidden border border-teal-100 shadow-xs bg-slate-100 h-56 sm:h-72 md:h-80 relative">
+        <img
+          id="hero-jct-sign"
+          src="img/SUZ_210413_06M.webp"
+          alt="東北自動車道・圏央道 久喜白岡ジャンクション分岐案内標識"
+          class="w-full h-full object-cover object-center"
+          fetchpriority="high"
+          decoding="async"
+          onerror="if(!this.dataset.triedRoot){this.dataset.triedRoot='1';this.src='SUZ_210413_06M.webp';}else{this.classList.add('hidden');document.getElementById('hero-jct-fallback').classList.remove('hidden');}"
+        />
+        <div id="hero-jct-fallback" class="hidden w-full h-full bg-gradient-to-br from-aline-blueLight via-white to-aline-tealLight flex flex-col items-center justify-center p-6 text-center">
+          <p class="text-sm font-extrabold text-slate-800">久喜白岡JCT（東北道・圏央道）イメージ</p>
+          <p class="text-xs text-slate-500 mt-1">（<code class="bg-white px-1.5 py-0.5 rounded border border-slate-200 font-en">img/SUZ_210413_06M.webp</code> を配置すると表示されます）</p>
+        </div>
+      </div>
 
-      <!-- ページ内目次 -->
-      <div class="mt-7 bg-slate-50 rounded-2xl p-5 border border-slate-200">
-        <div class="text-xs font-extrabold text-aline-teal tracking-wider uppercase mb-2.5">INDEX / このページの内容</div>
-        <ol class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-sm font-bold text-slate-800">
-          <li>
-            <a href="#why-kuki" class="hover:text-aline-teal transition-colors flex items-center gap-2">
-              <span class="font-en text-aline-teal">01.</span>なぜ埼玉の「久喜市」なのか
-            </a>
-          </li>
-          <li>
-            <a href="#area" class="hover:text-aline-teal transition-colors flex items-center gap-2">
-              <span class="font-en text-aline-teal">02.</span>埼玉県内の対応エリア・関東広域ネットワーク
-            </a>
+      <!-- リード文 -->
+      <p class="text-[15px] sm:text-base text-slate-600 leading-relaxed mt-6">
           </li>
           <li>
             <a href="#strengths" class="hover:text-aline-teal transition-colors flex items-center gap-2">
@@ -255,6 +255,11 @@
             <p class="text-[15px] text-slate-700 leading-relaxed">
               <strong>株式会社Aライン</strong>は埼玉県久喜市を拠点に、埼玉、東京、神奈川、及び関東各地に施工を行っています。現地調査や無料お見積りはもちろん、施工後のアフターフォローまで、地域に根ざした迅速な対応が可能です。
             </p>
+
+            <div class="pt-2 border-t border-teal-200/70 text-xs sm:text-sm text-slate-600 flex items-center gap-2">
+              <span class="font-extrabold text-aline-teal">拠点所在地：</span>
+              <span>〒340-0211 埼玉県久喜市上内1367-33</span>
+            </div>
           </div>
         </div>
       </div>
